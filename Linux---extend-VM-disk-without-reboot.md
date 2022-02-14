@@ -13,3 +13,6 @@ echo 1>/sys/class/scsi_device/X:X:X:X/device/block/device/rescan
 ```
 fdisk /dev/sdX
 ```
+
+
+[Source](https://kerneltalks.com/disk-management/how-to-rescan-disk-in-linux-after-extending-vmware-disk/)
