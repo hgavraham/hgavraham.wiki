@@ -84,4 +84,4 @@ function Get-FileMetaData {
     }
 }
 ```
-[All rights reserved to (click here)](https://evotec.xyz/getting-file-metadata-with-powershell-similar-to-what-windows-explorer-provides/)
+[Credit to... (click here)](https://evotec.xyz/getting-file-metadata-with-powershell-similar-to-what-windows-explorer-provides/)
