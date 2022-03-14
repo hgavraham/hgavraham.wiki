@@ -1,4 +1,5 @@
 # How to do an offline upgrade to RHEL 8 with Leapp?
+
 #### SOLUTION VERIFIED - Updated January 18 2022 at 12:42 PM - English 
 #### Environment
 * Red Hat Enterprise Linux 7.x
