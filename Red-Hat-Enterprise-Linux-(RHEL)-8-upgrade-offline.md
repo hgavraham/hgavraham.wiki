@@ -76,4 +76,18 @@ Read the leapp report and possibly fix any issue encountered.
 leapp upgrade --no-rhsm --enablerepo BaseOS --enablerepo AppStream
 ```
 
+# How to do an offline upgrade to RHEL 8 without Leapp?
+```
+yum update (--skip-broken --nobest)
+yum upgrade (--skip-broken --nobest)
+reboot
+```
+
+# Check if system is upgraded
+```
+cat /etc/*release
+uname -a
+uname -r
+```
+
 [Source](https://access.redhat.com/solutions/5492401)
