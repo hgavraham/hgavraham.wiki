@@ -1,4 +1,4 @@
-### Network Mask Prefix to Suffix function (pts) - Linux
+### Network Mask Prefix to Suffix function converter (pts) - Linux
 ```
 pts () {
     #echo "Prefix to Subnet converter"
@@ -17,4 +17,31 @@ pts () {
     #test the function
     #for((i=1 ; i<=32 ; i++)); do echo $i ;  pts $i ; done
 }
+```
+
+
+#### to watch the function after you insert it to terminl
+```
+type pts
+```
+OR
+```
+typeset -f | grep 'pts ()' -A28
+```
+OR
+```
+declare | grep 'pts ()' -A28
+```
+
+#### to save the function for every time you open the terminal (and after restart)
+```
+vi .bash_profile
+```
+OR
+```
+vi .profile
+```
+#### to remove the function from your bash
+```
+unset -f pts
 ```
