@@ -54,9 +54,13 @@ When you execute above command, it will generate following output:
 ***
 
 # Adding the function to the terminal
+
 Option 1:
+
 run it in the terminal
+
 Option 2
+
 copy the function to some script file named function.sh
 ```
 #! bin/bash
