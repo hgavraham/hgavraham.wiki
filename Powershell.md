@@ -2,7 +2,7 @@
 
 ### Powershell Get-FileMetaData
 
-```
+```powershell
 function Get-FileMetaData {
     <#
     .SYNOPSIS
