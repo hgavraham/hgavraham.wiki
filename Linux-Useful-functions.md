@@ -1,17 +1,17 @@
 
 # Logs
 ### Linux function for logger (log)
-```
+```bash
 function log_msg {
         echo "[`date '+ %F %T'` ]: $@"
  }
 ```
 Let us execute this function:
-```
+```bash
  $ log_msg "This is sample log message"
 ```
 When you execute this function, it will generate following output:
-```
+```bash
  [ 2018-08-16 19:56:34 ]: This is sample log message
 ```
 > [Source](https://www.linuxtechi.com/define-use-functions-linux-shell-script/)
@@ -22,17 +22,17 @@ When you execute this function, it will generate following output:
 # Searching
 
 ### Serach current directory
-```
+```bash
 function search {
       find . -name $1
  }
 ```
 Let us search directory namely dir4 using below command:
-```
+```bash
  $ search dir4
 ```
 When you execute above command, it will generate following output:
-```
+```bash
  ./dir1/dir2/dir3/dir4
 ```
 > [Source](https://www.linuxtechi.com/define-use-functions-linux-shell-script/)
@@ -41,7 +41,7 @@ When you execute above command, it will generate following output:
 # General
 
 ### digital clock
-```
+```bash
  function digital_clock {
             clear
             while [ 1 ]
@@ -56,7 +56,7 @@ When you execute above command, it will generate following output:
 
 
 ### Network Mask Prefix to Suffix function converter (pts) - Linux
-```
+```bash
 pts () {
     #echo "Prefix to Subnet converter"
     suffix=("0" "128" "192" "224" "240" "248" "252" "254" "255" )
@@ -80,47 +80,44 @@ pts () {
 *** 
 # Adding/Removing functions to the terminal
 
-Option 1:
-
-run it in the terminal...
-
-Option 2
-
+Option 1: <br>
+run it in the terminal... <br>
+Option 2:<br>
 copy the function to some script file named function.sh
-```
+```bash
 #! bin/bash
 function your_function{
     echo "Hello From function"
 }
 ```
 and run 
-```
+```bash
 $ source function.sh
 ```
 
 
 #### To watch the function after you insert it to terminl
-```
+```bash
 type pts
 ```
 OR
-```
+```bash
 typeset -f | grep 'pts ()' -A28
 ```
 OR
-```
+```bash
 declare | grep 'pts ()' -A28
 ```
 
 #### To save the function for every time you open the terminal (and after restart)
-```
+```bash
 vi .bash_profile
 ```
 OR
-```
+```bash
 vi .profile
 ```
 #### to remove the function from your bash
-```
+```bash
 unset -f pts
 ```
