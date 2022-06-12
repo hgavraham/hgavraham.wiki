@@ -1,2 +1,2 @@
 ## send message to not listed number
-https://wa.me/phonenumber
+https://wa.me/
