@@ -8,7 +8,7 @@ Open the registry (start menu >> search "regedit")
 
 Modify the OneDrive folder or path in the following locations: (or follow @xoxox advice and search for "OneDrive - (company name)"
 
-In HKEY_CURRENT_USER (HKCU) (4 locations)
+In HKEY_CURRENT_USER (HKCU) (6 locations)
 
 HKCU\Software\Microsoft\OneDrive\Accounts\Business1\UserFolder
 HKCU\Software\Microsoft\OneDrive\Accounts\Business1\DisplayName
@@ -19,8 +19,9 @@ HKCU\Software\SyncEngines\Providers\OneDrive\(ID)\MountPoint
 
 In HKEY_LOCAL_MACHINE (HKLM) (2 locations)
 
-HKLM\SOFTWARE\Microsoft\Security Center\Provider\CBP\(ID)\NAMESPACE ???
+HKLM\SOFTWARE\Microsoft\Security Center\Provider\CBP\(ID)\NAMESPACE - DONT NEED TO CHANGE!
 HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\SyncRootManager\OneDrive!(ID)\DisplayNameResource
+HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\SyncRootManager\OneDrive!(ID)\TenantName
 HKLM\SOFTWARE\Microsoft\Windows\CurrentVersion\Explorer\SyncRootManager\OneDrive!(ID)\UserSyncRoots\(SID)
 
 Open the following location: %UserProfile%\AppData\Local\Microsoft\OneDrive\settings\Business(X)
