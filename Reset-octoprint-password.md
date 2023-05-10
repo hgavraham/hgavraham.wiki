@@ -6,4 +6,4 @@ e.g. `octoprint user password test` for changing the password of the user named 
 It will prompt you for a new password and then set it on the user. <br>
 Restart OctoPrint for your changes to take effect, using `sudo service octoprint restart` or similar. <br>
 
-
+[Source](https://community.octoprint.org/t/i-forgot-my-octoprint-password-how-can-i-reset-it/215)
